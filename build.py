@@ -13,6 +13,7 @@ PAGES = [
     ("ferralis.html", "Ferralis"),
     ("essor.html", "Essor"),
     ("vespra.html", "Vespra"),
+    ("escapades.html", "Escapades"),
     ("methode.html", "Méthode"),
     ("a-propos.html", "À propos"),
     ("contact.html", "Contact"),
@@ -104,12 +105,13 @@ UI = {
 def nav_for(current: str, lang: str = "fr") -> str:
     out = []
     for slug, label in PAGES:
-        if slug.startswith("aloi-") or (lang == "en" and slug.startswith("aloi")):
+        if slug.startswith("aloi-") or (lang == "en" and (slug.startswith("aloi") or slug.startswith("escapades"))):
             continue
         if slug in ("index.html", "mentions-legales.html", "ferralis-confidentialite.html",
                     "ferralis-assistance.html", "essor-confidentialite.html", "essor-assistance.html",
                     "essor-methode.html", "vespra-confidentialite.html", "vespra-assistance.html",
-                    "vespra-privacy.html", "vespra-support.html"):
+                    "vespra-privacy.html", "vespra-support.html",
+                    "escapades-assistance.html", "escapades-confidentialite.html"):
             continue
         if slug.startswith("ferralis-conditions"):
             continue
@@ -121,6 +123,8 @@ def nav_for(current: str, lang: str = "fr") -> str:
             actif = "essor.html"
         elif current.startswith("vespra-"):
             actif = "vespra.html"
+        elif current.startswith("escapades-"):
+            actif = "escapades.html"
         elif current.startswith("aloi-"):
             actif = "aloi.html"
         cur = ' aria-current="page"' if slug == actif else ""
@@ -342,6 +346,10 @@ de la première maquette à la fiche App Store, puis les maintient.</p>
   son coucher, puis l'écoute des ronflements de la nuit, analysée sur l'iPhone. Sans
   compte ni collecte de données, achat unique sans abonnement.</p>
   <p><a class="more" href="vespra.html">Vespra : présentation, assistance, confidentialité</a></p>
+  <p>Escapades, application iOS de sorties et de séjours sportifs&nbsp;: l'app compose
+  le sport, le lieu, le bon moment et la nuit sur place, au départ de Lille et de la
+  Belgique. Sans compte ni collecte de données.</p>
+  <p><a class="more" href="escapades.html">Escapades : présentation, assistance, confidentialité</a></p>
 </section>
 
 <section>
@@ -1343,6 +1351,11 @@ PAGES[_i:_i] = FERRALIS_PAGES
 BODIES.update(FERRALIS_BODIES)
 BODIES["ferralis-confidentialite.html"] = FERRALIS_CONFIDENTIALITE
 ALOI_TITRES.update(FERRALIS_TITRES)
+exec((OUT / "pages_escapades.py").read_text(encoding="utf-8"))
+_i = [s for s, _ in PAGES].index("vespra-support.html") + 1
+PAGES[_i:_i] = [p for p in ESCAPADES_PAGES if p[0] != "escapades.html"]
+BODIES.update(ESCAPADES_BODIES)
+ALOI_TITRES.update(ESCAPADES_TITRES)
 
 for slug, label in PAGES:
     body, desc = BODIES[slug]
