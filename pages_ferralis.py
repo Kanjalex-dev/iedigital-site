@@ -15,7 +15,7 @@ FERRALIS_BODIES = {}
 FERRALIS_BODIES["ferralis-conditions.html"] = ("""
 <p class="eyebrow"><a href="ferralis.html">Ferralis</a></p>
 <h1>Conditions d'utilisation</h1>
-<p class="lede">Contrat de licence et conditions d'utilisation de Ferralis (iPhone et Apple Watch) · version du 25 octobre 2026</p>
+<p class="lede">Contrat de licence et conditions d'utilisation de Ferralis (iPhone et Apple Watch) · version du 9 décembre 2026</p>
 
 <div class="note" style="margin-bottom:32px">
 <p style="margin:0"><b>En bref.</b> Ferralis est un outil d'entraînement de musculation, pour un usage sportif et de loisir. Ce n'est pas un dispositif médical et il ne remplace pas l'avis d'un médecin. Tes données restent sur ton appareil et dans ton iCloud : nous n'y avons pas accès. Tu achètes tes abonnements auprès d'Apple ; c'est IE DIGITAL qui édite l'application et répond de son fonctionnement. Ces conditions ne réduisent aucun des droits que la loi te donne en tant que consommateur.</p>
@@ -28,7 +28,7 @@ FERRALIS_BODIES["ferralis-conditions.html"] = ("""
 
 <h2>2. Ce que fait Ferralis</h2>
 <p>Ferralis compose et fait évoluer un programme de musculation à partir de ce que tu lui indiques, guide tes séances, enregistre tes charges et ton historique, et propose des repères alimentaires généraux. L'app Apple Watch accompagne tes séances. À partir de la version 1.6, Ferralis peut aussi, si tu l'actives, lire les séances cardio enregistrées dans l'app Santé pour les afficher et organiser ton programme autour, et guider des séances d'intervalles.</p>
-<p>Ferralis fonctionne sans compte. Certaines fonctions demandent un abonnement ou l'achat à vie : elles sont décrites dans les <a href="https://iedigital.fr/ferralis-conditions-de-vente.html">conditions des achats</a>. Sans achat, l'application reste utilisable comme carnet du jour.</p>
+<p>Ferralis fonctionne sans compte. Certaines fonctions demandent un abonnement ou l'achat à vie : elles sont décrites dans les <a href="https://iedigital.fr/ferralis-conditions-de-vente.html">conditions des achats</a>. Si tu n'as jamais rien acheté, tu disposes de 2 séances offertes, avec toute l'application ouverte, sauf la séance libre. Ensuite, faire de nouvelles séances et suivre ton programme demandent un abonnement ou l'achat à vie ; ton historique reste consultable et exportable.</p>
 
 <h2>3. Avertissement : un usage sportif, pas médical</h2>
 <ul>
@@ -103,10 +103,10 @@ FERRALIS_BODIES["ferralis-conditions.html"] = ("""
 FERRALIS_BODIES["ferralis-conditions-de-vente.html"] = ("""
 <p class="eyebrow"><a href="ferralis.html">Ferralis</a></p>
 <h1>Conditions des achats</h1>
-<p class="lede">Abonnements, essai et achat à vie de Ferralis · version du 25 octobre 2026</p>
+<p class="lede">Abonnements, essai et achat à vie de Ferralis · version du 9 décembre 2026</p>
 
 <div class="note" style="margin-bottom:32px">
-<p style="margin:0"><b>En bref.</b> Tu achètes Ferralis dans l'App Store : <b>c'est Apple qui vend et encaisse</b>, selon ses propres conditions. Les abonnements se renouvellent automatiquement jusqu'à ce que tu les résilies, dans les réglages de ton compte Apple ou depuis Ferralis (<i>Gérer l'abonnement</i>). L'essai de 14 jours est gratuit ; sans résiliation au moins 24 heures avant sa fin, l'abonnement commence et il est facturé. Cette page te dit ce que tu achètes et à quelles conditions.</p>
+<p style="margin:0"><b>En bref.</b> Tu achètes Ferralis dans l'App Store : <b>c'est Apple qui vend et encaisse</b>, selon ses propres conditions. Les abonnements se renouvellent automatiquement jusqu'à ce que tu les résilies, dans les réglages de ton compte Apple ou depuis Ferralis (<i>Gérer l'abonnement</i>). Si tu n'as jamais rien acheté, 2 séances te sont offertes, avec toute l'application ouverte. Les abonnements peuvent commencer par un essai de 14 jours, sans paiement pendant l'essai ; sans résiliation au moins 24 heures avant sa fin, l'abonnement commence et il est facturé. Cette page te dit ce que tu achètes et à quelles conditions.</p>
 </div>
 
 <h2>1. Qui fait quoi</h2>
@@ -117,7 +117,7 @@ FERRALIS_BODIES["ferralis-conditions-de-vente.html"] = ("""
 
 <h2>2. Ce que tu peux acheter</h2>
 <ul>
-<li><b>Sans achat</b> : Ferralis reste utilisable comme carnet du jour (une séance que tu composes à la main, non conservée).</li>
+<li><b>Sans achat</b> : si tu n'as jamais rien acheté, 2 séances offertes, avec toute l'application ouverte (programme, charges proposées, Apple Watch, Suivi et, à partir de 18 ans, Nutrition), sauf la séance libre. Une séance compte quand c'est une séance de ton programme, terminée avec au moins une série cochée. Les 2 séances valent une fois pour l'appareil et le compte iCloud : créer un profil ou réinstaller l'application ne les renouvelle pas. Ensuite, faire de nouvelles séances et suivre ton programme demandent un abonnement ou l'achat à vie. Ce que tu as fait reste à toi : Suivi montre tes 30 derniers jours, le plus ancien est gardé sur ton appareil tant que tu ne supprimes pas le profil ou l'application, et l'export reste ouvert.</li>
 <li><b>L'abonnement mensuel</b> et <b>l'abonnement annuel</b> ouvrent toutes les fonctions de l'application pour la durée de la période payée : génération et évolution du programme, suivi de l'historique et des charges, repères alimentaires, accompagnement sur l'Apple Watch et, à partir de la version 1.6, intégration des séances cardio et séances d'intervalles guidées. Les fonctions qui lisent l'app Santé demandent en plus ton accord, que tu restes libre de refuser.</li>
 <li><b>L'achat à vie</b> ouvre les mêmes fonctions pour un paiement unique, sans renouvellement ni date de fin, sur les appareils liés à ton compte Apple. « À vie » désigne la vie de l'application, pas la tienne : tant que Ferralis existe, tu gardes ces fonctions et leurs mises à jour. Si IE DIGITAL cessait un jour de distribuer Ferralis, l'application déjà installée continuerait de fonctionner avec ces fonctions sur tes appareils compatibles, sans nouvelles mises à jour.</li>
 </ul>
@@ -127,12 +127,12 @@ FERRALIS_BODIES["ferralis-conditions-de-vente.html"] = ("""
 <p>Le prix de chaque formule est affiché sur l'écran d'achat de Ferralis et dans l'App Store, toutes taxes comprises, dans la monnaie de ton pays, avec sa période (par mois, par an, ou une fois pour l'achat à vie). C'est ce prix qui est facturé. Il peut varier d'un pays à l'autre.</p>
 <p>Si le prix d'un abonnement augmente, Apple t'en informe à l'avance, selon ses conditions ; tu peux alors résilier sans frais avant que le nouveau prix ne s'applique. Une baisse de prix, une offre ou un code promotionnel ne s'appliquent qu'aux conditions qui les accompagnent.</p>
 
-<h2>4. L'essai gratuit de 14 jours</h2>
+<h2>4. L'essai de 14 jours</h2>
 <ul>
-<li>Les abonnements mensuel et annuel peuvent commencer par un essai gratuit de 14 jours, une seule fois, si tu n'en as pas déjà bénéficié. L'écran d'achat indique si tu y as droit ; sinon, la formule est facturée dès l'achat.</li>
+<li>Les abonnements mensuel et annuel peuvent commencer par un essai de 14 jours, sans paiement pendant sa durée, une seule fois, si tu n'en as pas déjà bénéficié. L'écran d'achat indique si tu y as droit ; sinon, la formule est facturée dès l'achat.</li>
 <li>Rien n'est prélevé pendant l'essai. <b>Sauf résiliation au moins 24 heures avant la fin de l'essai, l'abonnement choisi commence automatiquement et sa première période est facturée</b> à la fin de l'essai.</li>
 <li>Si tu as autorisé les notifications, Ferralis t'envoie un rappel trois jours avant la fin de l'essai, avec le montant et la date du prélèvement. Ce rappel est une aide : il ne remplace pas ta propre vigilance, et il ne peut pas partir si les notifications sont coupées.</li>
-<li>Résilié avant la fin, l'essai ne coûte rien et Ferralis redevient un carnet du jour. Les règles d'Apple s'appliquent à un essai résilié (il ne peut pas être réactivé).</li>
+<li>Résilié avant la fin, l'essai ne coûte rien : tu gardes l'accès jusqu'à la fin de l'essai, puis il se ferme comme une fois les séances offertes faites (article 2). Les règles d'Apple s'appliquent à un essai résilié (il ne peut pas être réactivé).</li>
 </ul>
 
 <h2>5. Paiement et renouvellement</h2>
@@ -142,7 +142,7 @@ FERRALIS_BODIES["ferralis-conditions-de-vente.html"] = ("""
 <ul>
 <li><b>Depuis Ferralis</b> : <i>Profil › Toi › Abonnement › Gérer l'abonnement</i> ouvre la fenêtre de gestion d'Apple.</li>
 <li><b>Depuis l'iPhone</b> : <i>Réglages › ton nom › Abonnements › Ferralis</i>.</li>
-<li>La résiliation est gratuite. Elle prend effet à la fin de la période déjà payée : tu gardes l'accès jusque-là, puis Ferralis redevient un carnet du jour. Les données de ton programme et de ton historique restent sur ton appareil.</li>
+<li>La résiliation est sans frais. Elle prend effet à la fin de la période déjà payée : tu gardes l'accès jusque-là, puis il se ferme comme une fois les séances offertes faites (article 2). Les données de ton programme et de ton historique restent sur ton appareil.</li>
 <li>Supprimer l'application ne résilie pas l'abonnement.</li>
 </ul>
 
