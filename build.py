@@ -1041,8 +1041,9 @@ BODIES["essor-confidentialite.html"] = ("""
 BODIES["vespra.html"] = ("""
 <p class="eyebrow">Application iOS</p>
 <h1>Vespra</h1>
-<p class="lede">Ton soir, puis l'écoute. Un seul geste pour préparer le coucher, et le
-relevé des ronflements de la nuit, analysé sur l'iPhone.</p>
+<p class="lede">Ta nuit, entendue. Lance l'écoute, dors : au réveil, Vespra te montre
+tes ronflements à l'heure près, avec des extraits à réécouter. Tout est analysé sur
+l'iPhone, hors ligne. Et le soir, si tu veux, un geste et cinq minutes pour ralentir.</p>
 
 <section>
   <h2>En bref</h2>
