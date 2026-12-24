@@ -377,6 +377,13 @@ ul.plain li { margin-bottom: 8px; }
 }
 .foot a { display: inline-flex; align-items: center; min-height: 44px; }
 .foot .legal { margin: 0; }
+/* Écrans d'une app : trois de front, défilement latéral sur téléphone */
+.ecrans { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(170px, 1fr); gap: 16px;
+  margin: 28px 0 8px; overflow-x: auto; scroll-snap-type: x proximity; }
+.ecrans figure { margin: 0; scroll-snap-align: start; }
+.ecrans img { display: block; width: 100%; height: auto; border-radius: 22px; border: 1px solid var(--rule-strong); }
+.ecrans figcaption { margin-top: 8px; font-family: var(--mono); font-size: var(--s-1); line-height: 1.4; color: var(--ink-2); }
+
 /* Bouton App Store : l'action principale d'une page d'application */
 .store { margin-top: 12px; display: inline-flex; align-items: center; min-height: 48px; padding: 0 22px;
   border-radius: 10px; background: var(--accent); color: var(--ground); text-decoration: none;

@@ -600,6 +600,12 @@ d'affilée, et la charge monte.</p>
 
 <p><a class="store" href="https://apps.apple.com/fr/app/id6818583847?ct=site">Télécharger sur l'App Store</a></p>
 
+<div class="ecrans">
+  <figure><img src="assets/ferralis-focus-squat-fr.webp" width="480" height="1043" loading="lazy" alt="Séance en cours : squat à 80 kg, les disques à mettre de chaque côté de la barre sont dessinés"><figcaption>La charge, dessinée disque par disque</figcaption></figure>
+  <figure><img src="assets/ferralis-repos-coach-fr.webp" width="480" height="1043" loading="lazy" alt="Écran de repos : le minuteur et la remarque du coach"><figcaption>Le repos, avec le mot du coach</figcaption></figure>
+  <figure><img src="assets/ferralis-suivi-fr.webp" width="480" height="1043" loading="lazy" alt="Onglet Suivi : la courbe de force"><figcaption>Ta force, depuis le départ</figcaption></figure>
+</div>
+
 <section>
   <h2>En bref</h2>
   <dl class="facts">
