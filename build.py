@@ -224,10 +224,10 @@ construire. Celui qui vous répond est celui qui fait le travail.</p>
     <div><dt>Maintenance</dt><dd>Mises à jour pour les nouvelles versions d'iOS,
     corrections, évolutions.</dd></div>
   </dl>
-  <p class="note">Application en cours de développement&nbsp;:
-  <strong>Ferralis</strong>, application iOS de musculation, écrite en SwiftUI,
-  avec abonnement intégré, liaison avec l'app Santé et aucune donnée collectée. Elle
-  n'est pas encore publiée&nbsp;; elle le sera par IE DIGITAL.</p>
+  <p class="note">Notre application en ligne&nbsp;:
+  <a href="ferralis.html"><strong>Ferralis</strong></a>, le coach de musculation qui prépare la
+  séance et calcule chaque charge, sur iPhone et Apple Watch. Disponible sur
+  l'<a href="https://apps.apple.com/fr/app/id6818583847?ct=site">App Store</a>.</p>
   <p><a class="more" href="applications.html">Le détail de l'offre</a></p>
 </section>
 
@@ -332,12 +332,16 @@ de la première maquette à la fiche App Store, puis les maintient.</p>
 </section>
 
 <section>
-  <h2>En cours de développement</h2>
-  <p>Ferralis, application iOS de musculation&nbsp;: séances, charges et
-  mensurations, liaison avec l'app Santé, abonnement intégré. Écrite en SwiftUI, sans
-  compte ni collecte de données. Elle n'est pas encore publiée&nbsp;; elle le sera par
-  IE DIGITAL.</p>
+  <h2>En ligne</h2>
+  <p>Ferralis, le coach de musculation sur iPhone et Apple Watch&nbsp;: la séance est prête,
+  la charge de chaque série est calculée d'après ton matériel. Écrite en SwiftUI, sans
+  compte ni publicité. Disponible sur
+  l'<a href="https://apps.apple.com/fr/app/id6818583847?ct=site">App Store</a>.</p>
   <p><a class="more" href="ferralis.html">Ferralis : présentation, assistance, confidentialité</a></p>
+</section>
+
+<section>
+  <h2>En cours de développement</h2>
   <p>Essor, application iOS de bien-être&nbsp;: trois gestes par jour, une recette
   française le soir, un indice d'habitudes qui explique ses calculs. Sans compte ni
   collecte de données.</p>
@@ -590,9 +594,11 @@ tribunal de commerce de Lille Métropole, à jour au 17 septembre 2026.</p>
 BODIES["ferralis.html"] = ("""
 <p class="eyebrow">Application iOS</p>
 <h1>Ferralis</h1>
-<p class="lede">Programme de musculation et suivi de force. Ferralis construit ton programme
-sur ton matériel, ton niveau et tes jours, puis règle la charge de chaque exercice
-séance après séance, d'après ce que tu déclares.</p>
+<p class="lede">Ta séance de musculation est prête, et la charge de chaque série est calculée.
+Ferralis part de ton matériel, de ton niveau et de tes jours. Deux séances réussies
+d'affilée, et la charge monte.</p>
+
+<p><a class="store" href="https://apps.apple.com/fr/app/id6818583847?ct=site">Télécharger sur l'App Store</a></p>
 
 <section>
   <h2>En bref</h2>
@@ -600,7 +606,7 @@ séance après séance, d'après ce que tu déclares.</p>
     <div><dt>Plateforme</dt><dd>iPhone (iOS 17 et plus) et Apple Watch, sur l'App Store.</dd></div>
     <div><dt>Compte</dt><dd>Aucun. Pas de serveur Ferralis, pas de publicité, pas de traceur.</dd></div>
     <div><dt>Données</dt><dd>Enregistrées sur l'iPhone. Export d'une sauvegarde à tout moment.</dd></div>
-    <div><dt>Formules</dt><dd>2 séances offertes, toute l'app ouverte ; ensuite l'abonnement, avec 14 jours d'essai.</dd></div>
+    <div><dt>Formules</dt><dd>2 séances offertes, toute l'app ouverte, puis l'abonnement et ses 14 jours d'essai.</dd></div>
     <div><dt>Éditeur</dt><dd>IE DIGITAL</dd></div>
   </dl>
 </section>

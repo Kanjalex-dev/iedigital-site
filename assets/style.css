@@ -377,6 +377,11 @@ ul.plain li { margin-bottom: 8px; }
 }
 .foot a { display: inline-flex; align-items: center; min-height: 44px; }
 .foot .legal { margin: 0; }
+/* Bouton App Store : l'action principale d'une page d'application */
+.store { margin-top: 12px; display: inline-flex; align-items: center; min-height: 48px; padding: 0 22px;
+  border-radius: 10px; background: var(--accent); color: var(--ground); text-decoration: none;
+  font-family: var(--display); font-weight: 700; font-size: var(--s0); }
+.store:hover { background: var(--accent-ink); color: var(--ground); }
 .more { display: inline-flex; align-items: center; min-height: 44px;
   font-family: var(--mono); font-size: var(--s-1); letter-spacing: 0.02em; }
 section[id] { scroll-margin-top: 24px; }
