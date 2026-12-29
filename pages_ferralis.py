@@ -15,7 +15,7 @@ FERRALIS_BODIES = {}
 FERRALIS_BODIES["ferralis-conditions.html"] = ("""
 <p class="eyebrow"><a href="ferralis.html">Ferralis</a></p>
 <h1>Conditions d'utilisation</h1>
-<p class="lede">Contrat de licence et conditions d'utilisation de Ferralis (iPhone et Apple Watch) · version du 9 décembre 2026</p>
+<p class="lede">Contrat de licence et conditions d'utilisation de Ferralis (iPhone et Apple Watch) · version du 29 décembre 2026</p>
 
 <div class="note" style="margin-bottom:32px">
 <p style="margin:0"><b>En bref.</b> Ferralis est un outil d'entraînement de musculation, pour un usage sportif et de loisir. Ce n'est pas un dispositif médical et il ne remplace pas l'avis d'un médecin. Tes données restent sur ton appareil et dans ton iCloud : nous n'y avons pas accès. Tu achètes tes abonnements auprès d'Apple ; c'est IE DIGITAL qui édite l'application et répond de son fonctionnement. Ces conditions ne réduisent aucun des droits que la loi te donne en tant que consommateur.</p>
@@ -28,7 +28,7 @@ FERRALIS_BODIES["ferralis-conditions.html"] = ("""
 
 <h2>2. Ce que fait Ferralis</h2>
 <p>Ferralis compose et fait évoluer un programme de musculation à partir de ce que tu lui indiques, guide tes séances, enregistre tes charges et ton historique, et propose des repères alimentaires généraux. L'app Apple Watch accompagne tes séances. À partir de la version 1.6, Ferralis peut aussi, si tu l'actives, lire les séances cardio enregistrées dans l'app Santé pour les afficher et organiser ton programme autour, et guider des séances d'intervalles.</p>
-<p>Ferralis fonctionne sans compte. Certaines fonctions demandent un abonnement ou l'achat à vie : elles sont décrites dans les <a href="https://iedigital.fr/ferralis-conditions-de-vente.html">conditions des achats</a>. Si tu n'as jamais rien acheté, tu disposes de 2 séances offertes, avec toute l'application ouverte, sauf la séance libre. Ensuite, faire de nouvelles séances et suivre ton programme demandent un abonnement ou l'achat à vie ; ton historique reste consultable et exportable.</p>
+<p>Ferralis fonctionne sans compte. Certaines fonctions demandent un abonnement ou l'achat à vie : elles sont décrites dans les <a href="https://iedigital.fr/ferralis-conditions-de-vente.html">conditions des achats</a>. Si tu n'as jamais rien acheté, tu disposes de 2 séances offertes, avec toute l'application ouverte. Ensuite, faire de nouvelles séances et suivre ton programme demandent un abonnement ou l'achat à vie ; ton historique reste consultable et exportable.</p>
 
 <h2>3. Avertissement : un usage sportif, pas médical</h2>
 <ul>
@@ -103,7 +103,7 @@ FERRALIS_BODIES["ferralis-conditions.html"] = ("""
 FERRALIS_BODIES["ferralis-conditions-de-vente.html"] = ("""
 <p class="eyebrow"><a href="ferralis.html">Ferralis</a></p>
 <h1>Conditions des achats</h1>
-<p class="lede">Abonnements, essai et achat à vie de Ferralis · version du 9 décembre 2026</p>
+<p class="lede">Abonnements, essai et achat à vie de Ferralis · version du 29 décembre 2026</p>
 
 <div class="note" style="margin-bottom:32px">
 <p style="margin:0"><b>En bref.</b> Tu achètes Ferralis dans l'App Store : <b>c'est Apple qui vend et encaisse</b>, selon ses propres conditions. Les abonnements se renouvellent automatiquement jusqu'à ce que tu les résilies, dans les réglages de ton compte Apple ou depuis Ferralis (<i>Gérer l'abonnement</i>). Si tu n'as jamais rien acheté, 2 séances te sont offertes, avec toute l'application ouverte. Les abonnements peuvent commencer par un essai de 14 jours, sans paiement pendant l'essai ; sans résiliation au moins 24 heures avant sa fin, l'abonnement commence et il est facturé. Cette page te dit ce que tu achètes et à quelles conditions.</p>
@@ -117,7 +117,7 @@ FERRALIS_BODIES["ferralis-conditions-de-vente.html"] = ("""
 
 <h2>2. Ce que tu peux acheter</h2>
 <ul>
-<li><b>Sans achat</b> : si tu n'as jamais rien acheté, 2 séances offertes, avec toute l'application ouverte (programme, charges proposées, Apple Watch, Suivi et, à partir de 18 ans, Nutrition), sauf la séance libre. Une séance compte quand c'est une séance de ton programme, terminée avec au moins une série cochée. Les 2 séances valent une fois pour l'appareil et le compte iCloud : créer un profil ou réinstaller l'application ne les renouvelle pas. Ensuite, faire de nouvelles séances et suivre ton programme demandent un abonnement ou l'achat à vie. Ce que tu as fait reste à toi : Suivi montre tes 30 derniers jours, le plus ancien est gardé sur ton appareil tant que tu ne supprimes pas le profil ou l'application, et l'export reste ouvert.</li>
+<li><b>Sans achat</b> : si tu n'as jamais rien acheté, 2 séances offertes, avec toute l'application ouverte (programme, charges proposées, Apple Watch, Suivi et, à partir de 18 ans, Nutrition), séance libre comprise. Une séance compte quand elle est terminée dans l'app avec au moins une série cochée, qu'elle vienne de ton programme, d'une séance libre ou d'une séance faite chez toi. Les 2 séances valent une fois pour l'appareil et le compte iCloud : créer un profil ou réinstaller l'application ne les renouvelle pas. Ensuite, faire de nouvelles séances et suivre ton programme demandent un abonnement ou l'achat à vie. Ce que tu as fait reste à toi : Suivi montre tes 30 derniers jours, le plus ancien est gardé sur ton appareil tant que tu ne supprimes pas le profil ou l'application, et l'export reste ouvert.</li>
 <li><b>L'abonnement mensuel</b> et <b>l'abonnement annuel</b> ouvrent toutes les fonctions de l'application pour la durée de la période payée : génération et évolution du programme, suivi de l'historique et des charges, repères alimentaires, accompagnement sur l'Apple Watch et, à partir de la version 1.6, intégration des séances cardio et séances d'intervalles guidées. Les fonctions qui lisent l'app Santé demandent en plus ton accord, que tu restes libre de refuser.</li>
 <li><b>L'achat à vie</b> ouvre les mêmes fonctions pour un paiement unique, sans renouvellement ni date de fin, sur les appareils liés à ton compte Apple. « À vie » désigne la vie de l'application, pas la tienne : tant que Ferralis existe, tu gardes ces fonctions et leurs mises à jour. Si IE DIGITAL cessait un jour de distribuer Ferralis, l'application déjà installée continuerait de fonctionner avec ces fonctions sur tes appareils compatibles, sans nouvelles mises à jour.</li>
 </ul>
