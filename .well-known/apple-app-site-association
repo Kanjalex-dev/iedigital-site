@@ -1,0 +1,19 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": [
+          "FHPJ6L7WPN.fr.iedigital.forge"
+        ],
+        "components": [
+          {
+            "/": "/ferralis/p"
+          },
+          {
+            "/": "/ferralis/p/"
+          }
+        ]
+      }
+    ]
+  }
+}

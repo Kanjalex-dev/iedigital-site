@@ -1,0 +1,15 @@
+:root { color-scheme: dark; }
+body { margin: 0; background: #0f1316; color: #ece8e1; font: 16px/1.4 -apple-system, system-ui, sans-serif; }
+main { max-width: 480px; margin: 0 auto; padding: 24px 20px 40px; }
+.marque { font-weight: 800; letter-spacing: .08em; margin: 0 0 40px; }
+.sur { font-size: 11px; font-weight: 700; letter-spacing: .08em; margin: 0 0 4px; }
+h1 { font-size: 32px; line-height: 1.1; margin: 0 0 8px; overflow-wrap: anywhere; }
+.sous { color: #9aa3ab; margin: 0 0 20px; }
+.bouton { display: block; background: #d9a441; color: #15120b; text-align: center; font-weight: 700; padding: 16px; border-radius: 10px; text-decoration: none; }
+.bouton[hidden] { display: none; }
+.store { display: block; text-align: center; color: #8fbadd; padding: 14px; }
+h2 { display: flex; justify-content: space-between; align-items: baseline; font-size: 17px; margin: 24px 0 0; padding-bottom: 8px; border-bottom: 1px solid #2a3238; }
+h2 small { color: #9aa3ab; font-weight: 400; font-size: 13px; }
+.ligne { display: flex; justify-content: space-between; gap: 12px; padding: 12px 0; border-bottom: 1px solid #2a3238; }
+.ligne span { overflow-wrap: anywhere; min-width: 0; }
+.ligne b { font-family: ui-monospace, monospace; white-space: nowrap; }
